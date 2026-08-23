@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <!-- Halaman Utama -->
+  <url>
+    <loc>https://alurasystems.id/</loc>
+    <priority>1.00</priority>
+  </url>
+  <!-- Halaman Blog Utama -->
+  <url>
+    <loc>https://alurasystems.id/blog/</loc>
+    <priority>0.80</priority>
+  </url>
+  <!-- Artikel 1 -->
+  <url>
+    <loc>https://alurasystems.id/blog/biaya-marketplace-mencekik-seller.html</loc>
+    <priority>0.64</priority>
+  </url>
+  <!-- Artikel 2 -->
+  <url>
+    <loc>https://alurasystems.id/blog/kenapa-brand-besar-pindah-ke-website.html</loc>
+    <priority>0.64</priority>
+  </url>
+  <!-- Artikel 3 -->
+  <url>
+    <loc>https://alurasystems.id/blog/pentingnya-multi-channel-penjualan-website.html</loc>
+    <priority>0.64</priority>
+  </url>
+  <!-- Artikel 4 -->
+  <url>
+    <loc>https://alurasystems.id/blog/solusi-website-katalog-whatsapp.html</loc>
+    <priority>0.64</priority>
+  </url>
+  <!-- Artikel 5 -->
+  <url>
+    <loc>https://alurasystems.id/blog/viral-threads-potongan-marketplace.html</loc>
+    <priority>0.64</priority>
+  </url>
+</urlset>
