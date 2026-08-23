@@ -595,9 +595,6 @@ body {
 
 /* --- Responsive Mobile Layout --- */
 @media (max-width: 768px) {
-  .navbar {
-    position: relative;
-  }
   .nav-links {
     display: none;
   }
