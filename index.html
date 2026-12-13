@@ -3,23 +3,39 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>
-      Jasa Website Tour &amp; Travel + Sistem Booking | Alura Systems
-    </title>
+    <title>Jasa Website Travel &amp; Booking Bogor | Alura Systems</title>
     <meta
       name="description"
-      content="Pembuatan website resmi untuk bisnis tour, open trip, dan biro umroh lengkap dengan katalog itinerary rapi, kalkulator harga, serta booking dan pembayaran otomatis."
+      content="Jasa pembuatan website travel, open trip, dan biro umroh dari Bogor. Dilengkapi itinerary rapi, kalkulator paket, kunci kuota &amp; bayar DP QRIS/Visa otomatis."
     />
     <meta
       property="og:title"
-      content="Jasa Website Tour & Travel + Sistem Booking | Alura Systems"
+      content="Jasa Website Travel & Booking Bogor | Alura Systems"
     />
     <meta
       property="og:description"
-      content="Website resmi dan sistem booking 24 jam untuk travel agent agar tamu mudah cek paket, kunci kuota, dan bayar DP otomatis."
+      content="Bangun website resmi tour & travel dengan itinerary rapi di HP, kalkulator harga rombongan, dan pembayaran DP QRIS/VA/Visa otomatis 24 jam."
     />
     <meta property="og:type" content="website" />
+    <meta property="og:locale" content="id_ID" />
     <meta property="og:url" content="https://alurasystems.id/" />
+    <meta
+      property="og:image"
+      content="https://alurasystems.id/img/nusavoya-ultimate.png"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Jasa Website Travel & Booking Bogor | Alura Systems"
+    />
+    <meta
+      name="twitter:description"
+      content="Website resmi travel, open trip, dan biro umroh dari Bogor dengan sistem booking otomatis 24 jam."
+    />
+    <meta
+      name="twitter:image"
+      content="https://alurasystems.id/img/nusavoya-ultimate.png"
+    />
     <meta name="robots" content="index, follow" />
     <meta
       name="google-site-verification"
@@ -35,16 +51,46 @@
       href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
       rel="stylesheet"
     />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "ProfessionalService",
+        "name": "Alura Systems",
+        "url": "https://alurasystems.id/",
+        "logo": "https://alurasystems.id/img/logo_alura.png",
+        "image": "https://alurasystems.id/img/nusavoya-ultimate.png",
+        "description": "Jasa pembuatan website tour & travel, open trip, corporate outing, dan biro umroh berbasis di Bogor lengkap dengan sistem booking dan pembayaran otomatis.",
+        "email": "alurasystems@gmail.com",
+        "telephone": "+6281290413175",
+        "priceRange": "Rp1.349.000 - Rp5.399.000",
+        "founder": {
+          "@type": "Person",
+          "name": "Rai Rakhmat"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Bogor",
+          "addressRegion": "Jawa Barat",
+          "addressCountry": "ID"
+        },
+        "areaServed": ["Bogor", "Jabodetabek", "Bandung", "Bali", "Indonesia"]
+      }
+    </script>
   </head>
   <body>
     <header class="navbar">
       <div class="container nav-container">
         <a href="#home" class="logo">
-          <img src="img/logo_alura.png" alt="Logo Alura Systems" />
+          <img
+            src="img/logo_alura.png"
+            alt="Logo Alura Systems"
+            width="32"
+            height="32"
+          />
           <span><strong>Alura</strong>Systems</span>
         </a>
 
-        <button class="mobile-menu-btn" aria-label="Buka menu">
+        <button class="mobile-menu-btn" aria-label="Buka menu navigasi">
           <svg
             width="22"
             height="22"
@@ -59,7 +105,7 @@
           </svg>
         </button>
 
-        <nav class="nav-links">
+        <nav class="nav-links" aria-label="Navigasi utama">
           <a href="#home">Beranda</a>
           <a href="#solusi">Solusi Travel</a>
           <a href="#demo">Portofolio Demo</a>
@@ -82,15 +128,19 @@
 
     <main>
       <!-- HERO SECTION -->
-      <section id="home" class="hero-section">
+      <section id="home" class="hero-section" aria-labelledby="hero-heading">
         <div class="container hero-layout">
           <div class="hero-copy">
-            <span class="hero-kicker">Khusus Biro Tour, Open Trip &amp; Umroh</span>
-            <h1>Website Resmi Travel &amp; Sistem Booking Otomatis 24 Jam</h1>
+            <span class="hero-kicker"
+              >Jasa Website Travel &amp; Booking dari Bogor</span
+            >
+            <h1 id="hero-heading">
+              Website Resmi Travel &amp; Sistem Booking Otomatis 24 Jam
+            </h1>
             <p>
               Bantu calon tamu melihat itinerary dengan rapi di HP, menghitung
               estimasi biaya rombongan, hingga mengunci kuota dengan DP otomatis
-              tanpa menunggu admin membalas chat satu per satu.
+              tanpa menunggu admin membalas chat tengah malam.
             </p>
             <div class="hero-actions">
               <a href="#demo" class="btn-primary">Lihat 3 Demo Live Travel</a>
@@ -100,47 +150,55 @@
                 >Konsultasi WhatsApp</a
               >
             </div>
-            <div class="hero-note">
-              Dikembangkan oleh <strong>Rai Rakhmat (@rai.rakhmat)</strong> untuk
-              membantu travel agent punya saluran direct booking sendiri tanpa potongan
-              komisi OTA.
-            </div>
+            <p class="hero-note">
+              Dikembangkan di <strong>Bogor, Jawa Barat</strong> oleh
+              <strong>Rai Rakhmat (@rai.rakhmat)</strong> untuk membantu biro
+              tour, open trip, corporate outing, dan travel umroh seluruh
+              Indonesia punya jalur direct booking sendiri.
+            </p>
           </div>
 
-          <div class="hero-showcase">
+          <figure class="hero-showcase">
             <div class="showcase-img-wrap">
               <img
                 src="img/nusavoya-ultimate.png"
-                alt="Tampilan demo website booking travel Alura Systems"
+                alt="Tampilan demo website booking travel Svara Bali Escapes buatan Alura Systems"
+                width="1280"
+                height="800"
+                fetchpriority="high"
               />
             </div>
-            <div class="showcase-caption">
-              <span><strong>Live Demo:</strong> Svara Bali Escapes (Booking &amp; E-Ticket)</span>
+            <figcaption class="showcase-caption">
+              <span
+                ><strong>Live Demo:</strong> Svara Bali Escapes (Booking &amp;
+                E-Ticket)</span
+              >
               <a
                 href="https://nusavoya-ultimate-demo.netlify.app"
                 target="_blank"
                 rel="noopener noreferrer"
                 >Buka Website Demo</a
               >
-            </div>
-          </div>
+            </figcaption>
+          </figure>
         </div>
       </section>
 
       <!-- SOLUSI OPERASIONAL TRAVEL -->
-      <section id="solusi" class="section-light">
+      <section id="solusi" class="section-light" aria-labelledby="solusi-heading">
         <div class="container">
           <div class="section-title centered">
-            <h2>Dirancang untuk Masalah Harian Biro Travel</h2>
+            <h2 id="solusi-heading">Dirancang untuk Masalah Harian Biro Travel</h2>
             <p>
-              Bukan sekadar web profil biasa, setiap alur disiapkan untuk mengurangi
-              tamu yang menghilang sebelum transfer DP.
+              Bukan sekadar web profil biasa, setiap alur disiapkan untuk
+              mengurangi tamu yang menghilang sebelum transfer DP dan menghemat
+              komisi platform pihak ketiga.
             </p>
           </div>
 
           <div class="benefit-grid">
             <article class="benefit-card">
-              <div class="benefit-icon">
+              <div class="benefit-icon" aria-hidden="true">
                 <svg
                   width="22"
                   height="22"
@@ -157,14 +215,14 @@
               </div>
               <h3>Itinerary &amp; Harga Rapi di HP</h3>
               <p>
-                Calon tamu tidak lagi malas membuka file PDF belasan halaman. Jadwal
-                harian, fasilitas termasuk, serta kalkulator jumlah peserta langsung
-                jelas dalam satu link.
+                Calon tamu tidak lagi malas membuka file PDF belasan halaman.
+                Jadwal harian, fasilitas termasuk, serta kalkulator peserta
+                langsung jelas dalam satu tautan.
               </p>
             </article>
 
             <article class="benefit-card">
-              <div class="benefit-icon">
+              <div class="benefit-icon" aria-hidden="true">
                 <svg
                   width="22"
                   height="22"
@@ -182,12 +240,13 @@
               <h3>Kunci Kuota &amp; DP Otomatis</h3>
               <p>
                 Tamu lokal maupun mancanegara bisa langsung checkout via QRIS,
-                Virtual Account, atau Visa/Mastercard dengan e-ticket otomatis ke email.
+                Virtual Account, atau Visa/Mastercard dengan e-ticket otomatis
+                ke email.
               </p>
             </article>
 
             <article class="benefit-card">
-              <div class="benefit-icon">
+              <div class="benefit-icon" aria-hidden="true">
                 <svg
                   width="22"
                   height="22"
@@ -203,9 +262,9 @@
               </div>
               <h3>Kredibel untuk Umroh &amp; Korporat</h3>
               <p>
-                Saat HRD perusahaan atau keluarga jamaah mencari nama travel Anda di
-                Google, website resmi dengan katalog lengkap memperkuat kepercayaan untuk
-                closing.
+                Saat HRD perusahaan Bogor/Jakarta atau keluarga jamaah mencari
+                nama travel Anda di Google, website resmi dengan katalog lengkap
+                memperkuat kepercayaan closing.
               </p>
             </article>
           </div>
@@ -213,30 +272,35 @@
       </section>
 
       <!-- PORTOFOLIO & LIVE DEMO TRAVEL -->
-      <section id="demo" class="section-muted">
+      <section id="demo" class="section-muted" aria-labelledby="demo-heading">
         <div class="container">
           <div class="section-title centered">
-            <h2>Coba Langsung Portofolio Live Demo Travel</h2>
+            <h2 id="demo-heading">Coba Langsung Portofolio Live Demo Travel</h2>
             <p>
-              Klik tautan di bawah untuk mencoba langsung fitur kalkulator peserta,
-              CMS admin, hingga simulasi checkout booking dari HP Anda.
+              Klik tautan di bawah untuk mencoba langsung fitur kalkulator
+              peserta, CMS admin, hingga simulasi checkout booking dari HP Anda.
             </p>
           </div>
 
           <div class="portfolio-grid">
             <article class="portfolio-card">
-              <div class="portfolio-image">
+              <figure class="portfolio-image">
                 <img
                   src="img/nusavoya-starter.png"
                   alt="Demo Starter LokaTrip Penida dengan kalkulator paket travel"
+                  width="1280"
+                  height="800"
+                  loading="lazy"
+                  decoding="async"
                 />
-              </div>
+              </figure>
               <div class="portfolio-content">
                 <span class="demo-level">Demo Paket Starter</span>
                 <h3>LokaTrip Penida</h3>
                 <p>
-                  Landing page promosi satu destinasi dengan kalkulator estimasi biaya
-                  per peserta yang langsung mengisi format pesan ke WhatsApp admin.
+                  Landing page promosi satu destinasi dengan kalkulator estimasi
+                  biaya per peserta yang langsung mengisi pesan ke WhatsApp
+                  admin.
                 </p>
                 <a
                   href="https://nusavoya-starter-demo.netlify.app"
@@ -249,18 +313,23 @@
             </article>
 
             <article class="portfolio-card">
-              <div class="portfolio-image">
+              <figure class="portfolio-image">
                 <img
                   src="img/nusavoya-growth.png"
                   alt="Demo Growth NusaVoya Bali dengan company profile dan CMS admin"
+                  width="1280"
+                  height="800"
+                  loading="lazy"
+                  decoding="async"
                 />
-              </div>
+              </figure>
               <div class="portfolio-content">
                 <span class="demo-level">Demo Paket Growth</span>
                 <h3>NusaVoya Travel</h3>
                 <p>
-                  Company profile biro travel multi-halaman lengkap dengan CMS admin agar
-                  tim Anda bisa ubah harga dan jadwal keberangkatan sendiri.
+                  Company profile biro travel multi-halaman lengkap dengan CMS
+                  admin agar tim Anda bisa ubah harga dan jadwal keberangkatan
+                  sendiri.
                 </p>
                 <a
                   href="https://nusavoya-bali-demo.netlify.app"
@@ -273,19 +342,23 @@
             </article>
 
             <article class="portfolio-card">
-              <div class="portfolio-image">
+              <figure class="portfolio-image">
                 <img
                   src="img/nusavoya-ultimate.png"
                   alt="Demo Ultimate Svara Bali Escapes dengan booking dan payment gateway"
+                  width="1280"
+                  height="800"
+                  loading="lazy"
+                  decoding="async"
                 />
-              </div>
+              </figure>
               <div class="portfolio-content">
                 <span class="demo-level">Demo Paket Ultimate</span>
                 <h3>Svara Bali Escapes</h3>
                 <p>
                   Sistem booking online lengkap dengan pilihan kurs IDR/USD,
-                  pembayaran kartu &amp; QRIS 24 jam, kuota real-time, serta dashboard
-                  order admin.
+                  pembayaran kartu &amp; QRIS 24 jam, kuota real-time, serta
+                  dashboard order admin.
                 </p>
                 <a
                   href="https://nusavoya-ultimate-demo.netlify.app"
@@ -299,15 +372,26 @@
           </div>
 
           <div class="other-works">
-            <span class="other-works-label">Portofolio non-travel (e-commerce &amp; katalog UMKM):</span>
+            <span class="other-works-label"
+              >Portofolio non-travel (e-commerce &amp; katalog UMKM):</span
+            >
             <div class="other-works-links">
-              <a href="https://alurastores.netlify.app/" target="_blank" rel="noopener noreferrer"
+              <a
+                href="https://alurastores.netlify.app/"
+                target="_blank"
+                rel="noopener noreferrer"
                 >Alura Store</a
               >
-              <a href="https://kanvasa.netlify.app/" target="_blank" rel="noopener noreferrer"
+              <a
+                href="https://kanvasa.netlify.app/"
+                target="_blank"
+                rel="noopener noreferrer"
                 >Kanvasa Apparels</a
               >
-              <a href="https://topi-demo.netlify.app/" target="_blank" rel="noopener noreferrer"
+              <a
+                href="https://topi-demo.netlify.app/"
+                target="_blank"
+                rel="noopener noreferrer"
                 >Topi Katalog</a
               >
             </div>
@@ -316,13 +400,13 @@
       </section>
 
       <!-- PAKET HARGA TRAVEL -->
-      <section id="harga" class="section-light">
+      <section id="harga" class="section-light" aria-labelledby="harga-heading">
         <div class="container">
           <div class="section-title centered">
-            <h2>Pilihan Paket Website Tour &amp; Travel</h2>
+            <h2 id="harga-heading">Pilihan Paket Website Tour &amp; Travel</h2>
             <p>
-              Sekali bangun menjadi aset digital travel Anda sendiri, tanpa potongan
-              komisi penjualan dari Alura Systems.
+              Sekali bangun menjadi aset digital travel Anda sendiri, tanpa
+              potongan komisi penjualan dari Alura Systems.
             </p>
           </div>
 
@@ -330,17 +414,34 @@
             <article class="price-card">
               <h3 class="package-name">Starter</h3>
               <p class="package-desc">
-                Cocok untuk promosi satu paket unggulan atau penawaran musiman dari iklan.
+                Cocok untuk promosi satu paket unggulan atau penawaran musiman
+                dari iklan.
               </p>
               <div class="package-old-price">Rp1.500.000</div>
               <div class="package-price">Rp1.349.000</div>
               <ul class="feature-list">
-                <li><span class="check-icon">✓</span> Free Domain (.com) &amp; Hosting 1 tahun</li>
-                <li><span class="check-icon">✓</span> 1 Halaman utama + Free SSL</li>
-                <li><span class="check-icon">✓</span> Kalkulator estimasi harga ke WhatsApp</li>
-                <li><span class="check-icon">✓</span> Itinerary visual, testimoni &amp; FAQ</li>
-                <li><span class="check-icon">✓</span> 1 Email bisnis resmi + 2x revisi</li>
-                <li><span class="check-icon">✓</span> Garansi maintenance 15 hari</li>
+                <li>
+                  <span class="check-icon">✓</span> Free Domain (.com) &amp;
+                  Hosting 1 tahun
+                </li>
+                <li>
+                  <span class="check-icon">✓</span> 1 Halaman utama + Free SSL
+                </li>
+                <li>
+                  <span class="check-icon">✓</span> Kalkulator estimasi harga ke
+                  WhatsApp
+                </li>
+                <li>
+                  <span class="check-icon">✓</span> Itinerary visual, testimoni
+                  &amp; FAQ
+                </li>
+                <li>
+                  <span class="check-icon">✓</span> 1 Email bisnis resmi + 2x
+                  revisi
+                </li>
+                <li>
+                  <span class="check-icon">✓</span> Garansi maintenance 15 hari
+                </li>
               </ul>
               <div class="pkg-actions">
                 <a
@@ -361,7 +462,8 @@
             <article class="price-card">
               <h3 class="package-name">Growth</h3>
               <p class="package-desc">
-                Company profile lengkap dengan CMS admin untuk biro travel dan umroh.
+                Company profile lengkap dengan CMS admin untuk biro travel dan
+                umroh.
               </p>
               <div class="package-old-price">Rp3.000.000</div>
               <div class="package-price">Rp2.699.000</div>
@@ -370,11 +472,26 @@
                   <span class="check-icon">✓</span>
                   <strong>Semua fitur Starter, ditambah:</strong>
                 </li>
-                <li><span class="check-icon">✓</span> 5&ndash;7 halaman profil, paket &amp; legalitas</li>
-                <li><span class="check-icon">✓</span> Live CMS Admin (edit paket sendiri)</li>
-                <li><span class="check-icon">✓</span> Filter kategori destinasi &amp; tombol WA</li>
-                <li><span class="check-icon">✓</span> SEO on-page dasar &amp; 2 email bisnis</li>
-                <li><span class="check-icon">✓</span> 4x revisi + maintenance 1 bulan</li>
+                <li>
+                  <span class="check-icon">✓</span> 5&ndash;7 halaman profil,
+                  paket &amp; legalitas
+                </li>
+                <li>
+                  <span class="check-icon">✓</span> Live CMS Admin (edit paket
+                  sendiri)
+                </li>
+                <li>
+                  <span class="check-icon">✓</span> Filter kategori destinasi
+                  &amp; tombol WA
+                </li>
+                <li>
+                  <span class="check-icon">✓</span> SEO on-page dasar &amp; 2
+                  email bisnis
+                </li>
+                <li>
+                  <span class="check-icon">✓</span> 4x revisi + maintenance 1
+                  bulan
+                </li>
               </ul>
               <div class="pkg-actions">
                 <a
@@ -396,7 +513,8 @@
               <span class="popular-badge">Paling Diminati</span>
               <h3 class="package-name">Ultimate</h3>
               <p class="package-desc">
-                Sistem booking &amp; pembayaran otomatis 24 jam untuk open trip dan tamu WNA.
+                Sistem booking &amp; pembayaran otomatis 24 jam untuk open trip
+                dan tamu WNA.
               </p>
               <div class="package-old-price">Rp6.000.000</div>
               <div class="package-price">Rp5.399.000</div>
@@ -405,11 +523,26 @@
                   <span class="check-icon">✓</span>
                   <strong>Semua fitur Growth, ditambah:</strong>
                 </li>
-                <li><span class="check-icon">✓</span> Sistem booking &amp; kunci kuota kursi</li>
-                <li><span class="check-icon">✓</span> Payment gateway (QRIS, VA, Visa/MC)</li>
-                <li><span class="check-icon">✓</span> Tampilan harga multi-kurs IDR / USD</li>
-                <li><span class="check-icon">✓</span> E-Ticket &amp; invoice email otomatis</li>
-                <li><span class="check-icon">✓</span> Dashboard admin order + maint. 1,5 bulan</li>
+                <li>
+                  <span class="check-icon">✓</span> Sistem booking &amp; kunci
+                  kuota kursi
+                </li>
+                <li>
+                  <span class="check-icon">✓</span> Payment gateway (QRIS, VA,
+                  Visa/MC)
+                </li>
+                <li>
+                  <span class="check-icon">✓</span> Tampilan harga multi-kurs
+                  IDR / USD
+                </li>
+                <li>
+                  <span class="check-icon">✓</span> E-Ticket &amp; invoice email
+                  otomatis
+                </li>
+                <li>
+                  <span class="check-icon">✓</span> Dashboard admin order +
+                  maint. 1,5 bulan
+                </li>
               </ul>
               <div class="pkg-actions">
                 <a
@@ -430,10 +563,13 @@
 
           <div class="custom-enterprise">
             <div>
-              <h3>Butuh Sistem Custom untuk Biro Umroh atau Travel Multi-Cabang?</h3>
+              <h3>
+                Butuh Sistem Custom untuk Biro Umroh atau Travel Multi-Cabang?
+              </h3>
               <p>
-                Tersedia pengembangan khusus untuk pendaftaran jamaah, portal agen dan
-                komisi reseller, hingga integrasi sistem internal sesuai alur tim Anda.
+                Tersedia pengembangan khusus untuk pendaftaran jamaah, portal
+                agen dan komisi reseller, hingga integrasi sistem internal
+                sesuai alur tim Anda.
               </p>
             </div>
             <a
@@ -444,9 +580,117 @@
           </div>
 
           <p class="pricing-footnote">
-            Catatan: perpanjangan tahunan mengikuti tarif standar domain/hosting, dan biaya
-            transaksi mengikuti ketentuan penyedia payment gateway pilihan Anda.
+            Catatan: perpanjangan tahunan mengikuti tarif standar
+            domain/hosting, dan biaya transaksi mengikuti ketentuan penyedia
+            payment gateway pilihan Anda.
           </p>
+        </div>
+      </section>
+
+      <!-- PANDUAN & ARTIKEL SEO TRAVEL (INTERNAL LINKING) -->
+      <section
+        id="panduan"
+        class="section-muted"
+        aria-labelledby="panduan-heading"
+      >
+        <div class="container">
+          <div class="section-title centered">
+            <h2 id="panduan-heading">Panduan Strategi Digital Bisnis Travel</h2>
+            <p>
+              Pelajari cara menekan ketergantungan komisi OTA, mencegah tamu
+              ghosting, dan menyiapkan web resmi biro wisata dari Bogor hingga
+              pasar global.
+            </p>
+          </div>
+
+          <div class="guide-grid">
+            <article class="guide-card">
+              <div class="guide-thumb">
+                <img
+                  src="img/blog-bogor-puncak.jpg"
+                  alt="Perkebunan teh Puncak Bogor untuk wisata corporate outing"
+                  width="1200"
+                  height="675"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <div class="guide-body">
+                <span class="guide-meta">15 Menit Baca &bull; Pilar B2B &amp; Bogor</span>
+                <h3>
+                  Panduan Website Travel Bogor untuk Corporate Outing &amp; Biro
+                  Umroh
+                </h3>
+                <p>
+                  Bedah lengkap struktur website resmi, izin legalitas, Local
+                  SEO Bogor-Jabodetabek, hingga alur tembus penawaran HRD
+                  kantor.
+                </p>
+                <a
+                  href="./blog/website-resmi-biro-travel-bogor-corporate-umroh.html"
+                  class="portfolio-link"
+                  >Baca Panduan Lengkap &rarr;</a
+                >
+              </div>
+            </article>
+
+            <article class="guide-card">
+              <div class="guide-thumb">
+                <img
+                  src="img/blog-travel-owner.jpg"
+                  alt="Pemilik agen travel mengelola reservasi direct booking lewat laptop"
+                  width="1200"
+                  height="675"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <div class="guide-body">
+                <span class="guide-meta">9 Menit Baca &bull; Margin &amp; OTA</span>
+                <h3>
+                  Cara Kurangi Komisi OTA 20&ndash;30% dengan Direct Booking
+                </h3>
+                <p>
+                  Simulasi perhitungan omzet riil antara mengandalkan marketplace
+                  travel vs membangun jalur repeat booking di website sendiri.
+                </p>
+                <a
+                  href="./blog/kurangi-komisi-ota-website-booking-travel.html"
+                  class="portfolio-link"
+                  >Baca Studi Kasus &rarr;</a
+                >
+              </div>
+            </article>
+
+            <article class="guide-card">
+              <div class="guide-thumb">
+                <img
+                  src="img/blog-bali-cove.jpg"
+                  alt="Destinasi tebing pantai Bali untuk paket wisata domestik dan mancanegara"
+                  width="1200"
+                  height="675"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <div class="guide-body">
+                <span class="guide-meta">7 Menit Baca &bull; Payment 24/7</span>
+                <h3>
+                  Mengatasi Tamu Travel Ghosting DP Lewat QRIS &amp; Visa
+                  Otomatis
+                </h3>
+                <p>
+                  Kenapa tamu tengah malam dan turis asing sering batal saat
+                  diminta transfer manual, serta cara otomasi kunci kuota kursi.
+                </p>
+                <a
+                  href="./blog/atasi-tamu-ghosting-dp-otomatis-qris-visa.html"
+                  class="portfolio-link"
+                  >Baca Solusi Ghosting &rarr;</a
+                >
+              </div>
+            </article>
+          </div>
         </div>
       </section>
 
@@ -455,8 +699,9 @@
         <div class="container">
           <h2>Ingin Audit Singkat Link IG atau Website Travel Anda?</h2>
           <p>
-            Kirimkan profil Instagram atau website Anda lewat WhatsApp untuk diskusi
-            alur yang paling cocok dengan tipe tamu travel Anda sekarang.
+            Kirimkan profil Instagram atau website Anda lewat WhatsApp untuk
+            diskusi alur yang paling cocok dengan tipe tamu travel Anda
+            sekarang.
           </p>
           <a
             href="https://wa.me/6281290413175?text=Halo%20Kak%20Rai,%20saya%20mau%20konsultasi%20dan%20minta%20saran%20untuk%20website%20travel%20saya."
@@ -473,8 +718,8 @@
           <div class="footer-col">
             <h4>Alura Systems</h4>
             <p>
-              Pengembangan website resmi, halaman itinerary, dan sistem booking otomatis
-              khusus bisnis tour, open trip, dan biro umroh.
+              Pengembangan website resmi, halaman itinerary, dan sistem booking
+              otomatis khusus bisnis tour, open trip, dan biro umroh.
             </p>
             <p>Dikelola oleh Rai Rakhmat (@rai.rakhmat)</p>
           </div>
@@ -484,7 +729,7 @@
             <a href="#solusi">Solusi Travel</a>
             <a href="#demo">Portofolio Demo</a>
             <a href="#harga">Paket Harga</a>
-            <a href="./blog/index.html">Blog</a>
+            <a href="./blog/index.html">Blog &amp; Panduan</a>
           </div>
           <div class="footer-col">
             <h4>Live Demo Travel</h4>
@@ -508,13 +753,15 @@
             >
           </div>
           <div class="footer-col">
-            <h4>Kontak</h4>
-            <a href="mailto:alurasystems@gmail.com">alurasystems@gmail.com</a>
-            <a
-              href="https://wa.me/6281290413175?text=Halo%20Kak%20Rai,%20saya%20ingin%20konsultasi%20website%20travel."
-              >+62 812-9041-3175</a
-            >
-            <p>Melayani biro travel seluruh Indonesia</p>
+            <h4>Kontak &amp; Lokasi</h4>
+            <address class="footer-address">
+              <a href="mailto:alurasystems@gmail.com">alurasystems@gmail.com</a>
+              <a
+                href="https://wa.me/6281290413175?text=Halo%20Kak%20Rai,%20saya%20ingin%20konsultasi%20website%20travel."
+                >+62 812-9041-3175</a
+              >
+              <p>Bogor, Jawa Barat &mdash; Melayani seluruh Indonesia</p>
+            </address>
           </div>
         </div>
 
@@ -541,7 +788,12 @@
       </svg>
     </a>
 
-    <button id="backToTop" class="back-to-top" aria-label="Kembali ke atas" title="Kembali ke atas">
+    <button
+      id="backToTop"
+      class="back-to-top"
+      aria-label="Kembali ke atas"
+      title="Kembali ke atas"
+    >
       <svg
         width="20"
         height="20"
@@ -569,7 +821,9 @@
         navLinks.classList.toggle("active");
       });
       document.querySelectorAll(".nav-links a").forEach((link) => {
-        link.addEventListener("click", () => navLinks.classList.remove("active"));
+        link.addEventListener("click", () =>
+          navLinks.classList.remove("active")
+        );
       });
     </script>
   </body>

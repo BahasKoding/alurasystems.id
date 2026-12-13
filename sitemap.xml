@@ -1,38 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <!-- Halaman Utama -->
   <url>
     <loc>https://alurasystems.id/</loc>
+    <lastmod>2026-12-13</lastmod>
     <priority>1.00</priority>
   </url>
-  <!-- Halaman Blog Utama -->
   <url>
     <loc>https://alurasystems.id/blog/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://alurasystems.id/blog/website-resmi-biro-travel-bogor-corporate-umroh.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <priority>0.80</priority>
   </url>
-  <!-- Artikel 1 -->
   <url>
-    <loc>https://alurasystems.id/blog/biaya-marketplace-mencekik-seller.html</loc>
-    <priority>0.64</priority>
+    <loc>https://alurasystems.id/blog/kurangi-komisi-ota-website-booking-travel.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.75</priority>
   </url>
-  <!-- Artikel 2 -->
   <url>
-    <loc>https://alurasystems.id/blog/kenapa-brand-besar-pindah-ke-website.html</loc>
-    <priority>0.64</priority>
+    <loc>https://alurasystems.id/blog/atasi-tamu-ghosting-dp-otomatis-qris-visa.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.75</priority>
   </url>
-  <!-- Artikel 3 -->
   <url>
-    <loc>https://alurasystems.id/blog/pentingnya-multi-channel-penjualan-website.html</loc>
-    <priority>0.64</priority>
+    <loc>https://alurasystems.id/blog/kenapa-kirim-itinerary-pdf-bikin-tamu-mundur.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.75</priority>
   </url>
-  <!-- Artikel 4 -->
   <url>
-    <loc>https://alurasystems.id/blog/solusi-website-katalog-whatsapp.html</loc>
-    <priority>0.64</priority>
-  </url>
-  <!-- Artikel 5 -->
-  <url>
-    <loc>https://alurasystems.id/blog/viral-threads-potongan-marketplace.html</loc>
-    <priority>0.64</priority>
+    <loc>https://alurasystems.id/blog/optimasi-link-bio-instagram-travel-konversi.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.75</priority>
   </url>
 </urlset>
