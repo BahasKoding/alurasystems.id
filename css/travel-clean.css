@@ -511,6 +511,12 @@ img {
   border-radius: 999px;
 }
 
+.popular-badge-subtle {
+  background-color: var(--bg-tint);
+  color: var(--accent-blue-hover);
+  border: 1px solid #bfdbfe;
+}
+
 .package-name {
   font-size: 1.35rem;
   font-weight: 700;
